@@ -12,18 +12,16 @@ rm -v ~/.gitconfig
 ln -s ~/.dotfiles/.gitconfig ~/.gitconfig
 
 # Install Node
-# Required for neovim plugins.
 wget https://nodejs.org/dist/v22.2.0/node-v22.2.0-linux-x64.tar.xz
 sudo tar -xvf node-v22.2.0-linux-x64.tar.xz -C /usr/local
 rm node-v22.2.0-linux-x64.tar.xz
 
-# Nvim Installation
+# Nvim 13.0 Installation
 curl -LO https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.tar.gz
 tar -xzf nvim-linux-x86_64.tar.gz
 sudo rm -rfv /usr/local/nvim-linux64
 sudo cp -rv nvim-linux-x86_64 /usr/local/nvim-linux64
 rm -rfv nvim-linux-x86_64.tar.gz nvim-linux-x86_64
-
 rm -rfv ~/.config/nvim
 git submodule init
 git submodule update

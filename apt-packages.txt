@@ -8,3 +8,4 @@ grep
 wget
 curl
 fzf
+tree-sitter-cli
