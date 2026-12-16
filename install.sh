@@ -2,8 +2,6 @@ sudo apt update
 sudo apt upgrade
 
 sudo apt install $(cat ./apt-packages.txt)
-sh ./autoinstall/other-installs.sh
-sh ./autoinstall/debugpy-venv.sh
 
 # Bashrc
 rm -v ~/.bashrc
@@ -20,10 +18,10 @@ sudo tar -xvf node-v22.2.0-linux-x64.tar.xz -C /usr/local
 rm node-v22.2.0-linux-x64.tar.xz
 
 # Nvim Installation
-curl -LO https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x86_64.tar.gz
+curl -LO https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.tar.gz
 tar -xzf nvim-linux-x86_64.tar.gz
 sudo rm -rfv /usr/local/nvim-linux64
-sudo cp -r nvim-linux-x86_64 /usr/local/nvim-linux64
+sudo cp -rv nvim-linux-x86_64 /usr/local/nvim-linux64
 rm -rfv nvim-linux-x86_64.tar.gz nvim-linux-x86_64
 
 rm -rfv ~/.config/nvim
