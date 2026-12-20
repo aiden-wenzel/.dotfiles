@@ -22,3 +22,14 @@ systemctl --user daemon-reload
 systemctl --user enable --now rclone-dropbox.service
 systemctl --user status rclone-dropbox.service
 ```
+
+# Install Tree Sitter CLI
+This is required for nvim-treesitter to work.
+
+```
+wget https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-cli-linux-x64.zip
+unzip tree-sitter-cli-linux-x64.zip
+sudo mv tree-sitter /usr/local/bin/
+sudo chmod +x /usr/local/bin/tree-sitter
+rm -rf *tree-sitter*
+```
