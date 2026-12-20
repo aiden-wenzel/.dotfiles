@@ -1,0 +1,2 @@
+- Install .deb package `sudo dpkg -i <package>.deb`
+- Remove .deb package`sudo dpkg -r <package>.deb`

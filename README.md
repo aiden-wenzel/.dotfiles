@@ -33,3 +33,8 @@ sudo mv tree-sitter /usr/local/bin/
 sudo chmod +x /usr/local/bin/tree-sitter
 rm -rf *tree-sitter*
 ```
+
+# Install Wezterm
+- Download deb package with `https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.deb`
+- Install with `sudo dpkg -i 20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.deb`
+- Link config to home directory with `ln -s ~/.dotfiles/.wezterm.lua ~/.wezterm.lua`
