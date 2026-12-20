@@ -9,3 +9,16 @@ zcat < install-tl-unx.tar.gz | tar xf - # note final - on that command line
 cd install-tl-2*
 sudo perl ./install-tl --no-interaction # as root or with writable destination
 ```
+
+# Installing RClone
+
+- Install RClone with `sudo -v ; curl https://rclone.org/install.sh | sudo bash`
+- Run `rclone config` and follow installation guidelines for dropbox at https://rclone.org/dropbox/. Name the remote `dropbox`.
+- Ensure that `~/Dropbox` exists.
+- Check that `~/.config/systemd` exists and points to `~/.dotfiles/.config/systemd`. If not run `ln -s ~/.dotfiles/.config/systemd ~/.config/systemd`.
+- Reload the daemon, enable the service, and check that the service runs with
+```
+systemctl --user daemon-reload
+systemctl --user enable --now rclone-dropbox.service
+systemctl --user status rclone-dropbox.service
+```
