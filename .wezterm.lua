@@ -9,6 +9,7 @@ local config = wezterm.config_builder()
 config.font_size = 10
 config.color_scheme = 'Gruvbox Dark (Gogh)'
 config.audible_bell = "Disabled"
+config.front_end = "Software"
 
 -- Finally, return the configuration to wezterm:
 return config
